@@ -1,5 +1,7 @@
 # HSL Map Server
 
+> **Deprecated.** The map server has been replaced by [hsl-map-tileserver-gl](https://github.com/HSLdevcom/hsl-map-tileserver-gl). This repository is no longer deployed or built on a schedule.
+
 A map server used to serve xyz-tiles in raster and vector formats for HSL applications.
 
 

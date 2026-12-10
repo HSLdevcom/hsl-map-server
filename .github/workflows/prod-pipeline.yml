@@ -1,7 +1,5 @@
 name: Process master push or pr
 on:
-  schedule:
-    - cron:  45 1 * * *
   push:
     branches:
       - master
