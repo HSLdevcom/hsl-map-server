@@ -1,7 +1,5 @@
 name: Process dev push or pr
 on:
-  schedule:
-   - cron:  '45 0 * * *'
   push:
     branches:
       - develop
